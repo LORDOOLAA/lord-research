@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="890" viewBox="0 0 820 890" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="30" y="30" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="61.0" r="13" fill="#0f172a"/>
+<text x="58" y="65.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">1</text>
+<text x="82" y="56" font-size="15" font-weight="650" fill="#0f172a">Envelope</text>
+<text x="82" y="75" font-size="10.8" fill="#64748b">the entry interview, the branch, the depth tier</text>
+<line x1="390" y1="61.0" x2="408" y2="61.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<text x="416" y="57.0" font-size="11.2" fill="#b45309">profile.py --check</text>
+<line x1="210" y1="92" x2="210" y2="111" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M206 105 L210 112 L214 105" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="30" y="118" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="149.0" r="13" fill="#0f172a"/>
+<text x="58" y="153.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">2</text>
+<text x="82" y="144" font-size="15" font-weight="650" fill="#0f172a">Question</text>
+<text x="82" y="163" font-size="10.8" fill="#64748b">interview-me, brainstorming, hypothesis-generation</text>
+<line x1="390" y1="149.0" x2="408" y2="149.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<text x="416" y="145.0" font-size="11.2" fill="#b45309">research-question-audit</text>
+<line x1="210" y1="180" x2="210" y2="199" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M206 193 L210 200 L214 193" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="30" y="206" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="237.0" r="13" fill="#0f172a"/>
+<text x="58" y="241.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">3</text>
+<text x="82" y="232" font-size="15" font-weight="650" fill="#0f172a">Prior art</text>
+<text x="82" y="251" font-size="10.8" fill="#64748b">originality check, literature review, gap finder</text>
+<line x1="390" y1="237.0" x2="408" y2="237.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<text x="416" y="233.0" font-size="11.2" fill="#b45309">citation-audit</text>
+<text x="416" y="248.0" font-size="11.2" fill="#b45309">citation-forensics</text>
+<line x1="210" y1="268" x2="210" y2="287" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M206 281 L210 288 L214 281" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="30" y="294" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="325.0" r="13" fill="#0f172a"/>
+<text x="58" y="329.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">4</text>
+<text x="82" y="320" font-size="15" font-weight="650" fill="#0f172a">Design</text>
+<text x="82" y="339" font-size="10.8" fill="#64748b">metric-choice, experimental-design, power-analysis</text>
+<line x1="390" y1="325.0" x2="408" y2="325.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<text x="416" y="321.0" font-size="11.2" fill="#b45309">data-leakage-audit</text>
+<line x1="210" y1="356" x2="210" y2="375" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M206 369 L210 376 L214 369" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="30" y="382" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="413.0" r="13" fill="#0f172a"/>
+<text x="58" y="417.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">5</text>
+<text x="82" y="408" font-size="15" font-weight="650" fill="#0f172a">Run</text>
+<text x="82" y="427" font-size="10.8" fill="#64748b">launch, tracking, cluster runs, reproducible envs</text>
+<line x1="390" y1="413.0" x2="408" y2="413.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<text x="416" y="409.0" font-size="11.2" fill="#b45309">experiment-audit</text>
+<text x="416" y="424.0" font-size="11.2" fill="#b45309">baseline-comparison-audit</text>
+<text x="416" y="439.0" font-size="11.2" fill="#b45309">experiment-forensics</text>
+<line x1="210" y1="444" x2="210" y2="463" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M206 457 L210 464 L214 457" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="30" y="470" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="501.0" r="13" fill="#0f172a"/>
+<text x="58" y="505.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">6</text>
+<text x="82" y="496" font-size="15" font-weight="650" fill="#0f172a">Analysis</text>
+<text x="82" y="515" font-size="10.8" fill="#64748b">statistics, interpret-results, evidence-ledger</text>
+<line x1="390" y1="501.0" x2="408" y2="501.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<text x="416" y="497.0" font-size="11.2" fill="#b45309">number-audit</text>
+<text x="416" y="512.0" font-size="11.2" fill="#b45309">figure-check</text>
+<text x="416" y="527.0" font-size="11.2" fill="#b45309">consistency-audit</text>
+<line x1="210" y1="532" x2="210" y2="551" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M206 545 L210 552 L214 545" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="30" y="558" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="589.0" r="13" fill="#0f172a"/>
+<text x="58" y="593.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">7</text>
+<text x="82" y="584" font-size="15" font-weight="650" fill="#0f172a">Write</text>
+<text x="82" y="603" font-size="10.8" fill="#64748b">scientific-writing, abstract, related work, polish</text>
+<line x1="390" y1="589.0" x2="408" y2="589.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<text x="416" y="585.0" font-size="11.2" fill="#b45309">slop-scan</text>
+<text x="416" y="600.0" font-size="11.2" fill="#b45309">repro-check</text>
+<text x="416" y="615.0" font-size="11.2" fill="#b45309">verify-claims</text>
+<line x1="210" y1="620" x2="210" y2="639" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M206 633 L210 640 L214 633" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="30" y="646" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="677.0" r="13" fill="#0f172a"/>
+<text x="58" y="681.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">8</text>
+<text x="82" y="672" font-size="15" font-weight="650" fill="#0f172a">Review panel</text>
+<text x="82" y="691" font-size="10.8" fill="#64748b">eight reviewers and a decision seat</text>
+<line x1="390" y1="677.0" x2="408" y2="677.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<rect x="30" y="716" width="760" height="42" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<rect x="42" y="725" width="55" height="24" rx="12" fill="#ffffff" stroke="#4338ca"/>
+<text x="69" y="741" text-anchor="middle" font-size="10.6" fill="#3730a3">section</text>
+<rect x="105" y="725" width="73" height="24" rx="12" fill="#ffffff" stroke="#4338ca"/>
+<text x="141" y="741" text-anchor="middle" font-size="10.6" fill="#3730a3">statistics</text>
+<rect x="186" y="725" width="55" height="24" rx="12" fill="#ffffff" stroke="#4338ca"/>
+<text x="213" y="741" text-anchor="middle" font-size="10.6" fill="#3730a3">novelty</text>
+<rect x="248" y="725" width="104" height="24" rx="12" fill="#ffffff" stroke="#4338ca"/>
+<text x="300" y="741" text-anchor="middle" font-size="10.6" fill="#3730a3">reproducibility</text>
+<rect x="360" y="725" width="55" height="24" rx="12" fill="#ffffff" stroke="#4338ca"/>
+<text x="387" y="741" text-anchor="middle" font-size="10.6" fill="#3730a3">figures</text>
+<rect x="423" y="725" width="67" height="24" rx="12" fill="#ffffff" stroke="#4338ca"/>
+<text x="456" y="741" text-anchor="middle" font-size="10.6" fill="#3730a3">citations</text>
+<rect x="498" y="725" width="55" height="24" rx="12" fill="#ffffff" stroke="#4338ca"/>
+<text x="525" y="741" text-anchor="middle" font-size="10.6" fill="#3730a3">writing</text>
+<rect x="560" y="725" width="61" height="24" rx="12" fill="#4338ca" stroke="#4338ca"/>
+<text x="591" y="741" text-anchor="middle" font-size="10.6" fill="#ffffff">decision</text>
+<line x1="210" y1="758" x2="210" y2="777" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M206 771 L210 778 L214 771" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="30" y="784" width="360" height="62" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+<circle cx="58" cy="815.0" r="13" fill="#0f172a"/>
+<text x="58" y="819.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">9</text>
+<text x="82" y="810" font-size="15" font-weight="650" fill="#0f172a">Ship</text>
+<text x="82" y="829" font-size="10.8" fill="#64748b">venue, page limit, camera-ready, artefacts</text>
+<line x1="390" y1="815.0" x2="408" y2="815.0" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+<text x="416" y="811.0" font-size="11.2" fill="#b45309">preflight</text>
+<text x="416" y="826.0" font-size="11.2" fill="#b45309">preflight-check</text>
+<text x="30" y="884" font-size="10.5" fill="#64748b">Every stage has a doer and a checker. A number in the paper that cannot be traced to results, runs or a table is a bug.</text>
+</svg>
+

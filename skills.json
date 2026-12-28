@@ -1,0 +1,62 @@
+{
+  "repository": "lord-research",
+  "core_commit": "d67fd6b866dce621627515ed32f5d143d8ca2208",
+  "generated": "2026-12-28",
+  "what": "The front door. Each area repository carries the full research lifecycle plus its field skills; this repository links to them and holds nothing else.",
+  "areas": [
+    {
+      "repository": "lord-research-ml",
+      "name": "Machine learning, AI and data science",
+      "who": "A project whose experiment is a model or a dataset",
+      "field_skills": 28,
+      "skills_json": "https://github.com/LORDOOLAA/lord-research-ml/blob/main/skills.json"
+    },
+    {
+      "repository": "lord-research-bio",
+      "name": "Biology, genomics and multi-omics",
+      "who": "Bench and computational biology, from sequences to neuroscience data",
+      "field_skills": 59,
+      "skills_json": "https://github.com/LORDOOLAA/lord-research-bio/blob/main/skills.json"
+    },
+    {
+      "repository": "lord-research-chemistry",
+      "name": "Chemistry, drug discovery and the wet lab",
+      "who": "Medicinal and computational chemistry, analytical labs, lab automation",
+      "field_skills": 21,
+      "skills_json": "https://github.com/LORDOOLAA/lord-research-chemistry/blob/main/skills.json"
+    },
+    {
+      "repository": "lord-research-medicine",
+      "name": "Medicine, clinical research and medical imaging",
+      "who": "Clinician-researchers, health-data scientists, imaging and pathology groups",
+      "field_skills": 21,
+      "skills_json": "https://github.com/LORDOOLAA/lord-research-medicine/blob/main/skills.json"
+    },
+    {
+      "repository": "lord-research-physics",
+      "name": "Physics, astronomy, materials and engineering simulation",
+      "who": "Physicists, astronomers, materials scientists and engineers",
+      "field_skills": 25,
+      "skills_json": "https://github.com/LORDOOLAA/lord-research-physics/blob/main/skills.json"
+    }
+  ],
+  "shared_pipeline": {
+    "lifecycle_skills": 128,
+    "vendored": 107,
+    "written_here": 21,
+    "core_commit": "d67fd6b"
+  },
+  "stage_order": [
+    "envelope",
+    "question",
+    "prior-art",
+    "citation",
+    "design",
+    "run",
+    "analysis",
+    "write",
+    "review",
+    "ship"
+  ],
+  "skills": []
+}

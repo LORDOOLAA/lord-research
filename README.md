@@ -1,0 +1,45 @@
+# lord-research
+
+One research project, start to finish, as agent skills: the question, the literature, the design, the code, the statistics, the figures, the writing, the review, the poster and the released artefact. It is split by field, because a chemist and a machine-learning researcher need different tools for the same nine stages: every area repository below carries the whole pipeline plus the field skills that make it work in that field.
+
+![The pipeline, top to bottom, with the checkers beside their stages and the review panel at the end](docs/pipeline.svg)
+
+## The areas
+
+| Repository | Who it is for | Field skills |
+|---|---|---|
+| [lord-research-ml](https://github.com/LORDOOLAA/lord-research-ml) | A project whose experiment is a model or a dataset: an ML paper, a benchmark, a forecasting study, a data-heavy thesis | 28 |
+| [lord-research-bio](https://github.com/LORDOOLAA/lord-research-bio) | Bench and computational biology: genomics, single-cell, CRISPR screens, microbiomes, proteomics, flow cytometry, neuroscience data | 59 |
+| [lord-research-chemistry](https://github.com/LORDOOLAA/lord-research-chemistry) | Medicinal and computational chemistry, drug discovery, analytical labs: SMILES to a validated assay | 21 |
+| [lord-research-medicine](https://github.com/LORDOOLAA/lord-research-medicine) | Clinician-researchers and health-data groups: cohort studies, prediction models, trial analyses, pathology and imaging pipelines | 21 |
+| [lord-research-physics](https://github.com/LORDOOLAA/lord-research-physics) | Physics, astronomy, quantum, materials and engineering simulation, including lab hardware design | 25 |
+
+Each area repository is complete on its own. You clone the one that matches your field and you have the whole pipeline plus that field's skills; nothing sends you to another repository for a skill.
+
+## The shared pipeline
+
+Every area repository carries the same lifecycle, copied in full, so the pipeline improves in one place and the areas follow.
+
+| Stage | What happens | Checkers beside it |
+|---|---|---|
+| Envelope | `capability-profile` runs the entry interview: field, question or area, deadline, purpose, team, data, deliverable, definition of done. `--route` sends a written question straight to the prior-art check and an area through ideation, and turns the weeks left into a depth tier that caps how many experiments, baselines and ablations a plan may contain | `profile.py --check` blocks on anything unanswered |
+| Question | `interview-me`, `scientific-brainstorming`, `hypothesis-generation`, `idea-posterior` | `research-question-audit` |
+| Prior art | `check-originality`, `novelty-duplication-advisory`, `literature-review`, `systematic-review`, `research-gap-finder` | `citation-audit`, `citation-forensics` |
+| Design | `metric-choice`, `experimental-design`, `design-of-experiments`, `power-analysis`, `preregister` | `data-leakage-audit` before any code |
+| Run | `launch`, `experiment-tracking`, `running-cluster-experiments`, `reproducible-environments` | `experiment-audit`, `baseline-comparison-audit`, `experiment-forensics` |
+| Analysis | `statistical-analysis`, `interpret-results`, `data-analysis`, `evidence-ledger` | `number-audit`, `figure-check`, `consistency-audit` |
+| Write | `scientific-writing`, `write-abstract`, `draft-related-work`, `polish-prose` | `slop-scan`, `repro-check`, `verify-claims` |
+| Review | `review-panel`: eight reviewers and a decision seat | the panel is the checker |
+| Ship | `select-venue`, `tailor-to-venue`, `fit-page-limit`, `prepare-camera-ready`, `prepare-artifacts`, `latex-posters`, `scientific-slides` | `preflight`, `preflight-check` |
+
+Every stage has a doer and a checker, and a number in the paper that cannot be traced to `results/`, `runs/` or a table is a bug.
+
+## Where the skills come from
+
+The lifecycle skills are 107 vendored open-source skills from 34 repositories (MIT and Apache-2.0, byte-for-byte, each with `ORIGIN.md` and `LICENSE-UPSTREAM`) plus 21 written for this project and marked as ours. The field skills are vendored from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e688f379e7fbe287a9fae882b447d` (MIT). Every repository has its own `CREDITS.md`, `upstream.lock` and `skills.json`.
+
+The pipeline itself is MIT, Copyright 2026 Adel Abbas. The vendored skills keep their own licences.
+
+## Machine-readable
+
+`skills.json` at the root of each area repository is one entry per skill: name, path, stage, what it does, what it needs, what it hands to the next stage, and what it cannot do. Read that file to route work without opening a hundred `SKILL.md` files.
