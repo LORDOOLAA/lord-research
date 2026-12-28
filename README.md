@@ -13,6 +13,12 @@ One research project, start to finish, as agent skills: the question, the litera
 | [lord-research-chemistry](https://github.com/LORDOOLAA/lord-research-chemistry) | Medicinal and computational chemistry, drug discovery, analytical labs: SMILES to a validated assay | 21 |
 | [lord-research-medicine](https://github.com/LORDOOLAA/lord-research-medicine) | Clinician-researchers and health-data groups: cohort studies, prediction models, trial analyses, pathology and imaging pipelines | 21 |
 | [lord-research-physics](https://github.com/LORDOOLAA/lord-research-physics) | Physics, astronomy, quantum, materials and engineering simulation, including lab hardware design | 25 |
+| [lord-research-social-science](https://github.com/LORDOOLAA/lord-research-social-science) | Economics, psychology, sociology, political science, education and management: causal design, RCTs, surveys, qualitative coding, replication packages | 20 |
+| [lord-research-earth](https://github.com/LORDOOLAA/lord-research-earth) | Geoscience, climate, environmental, ocean and atmospheric science: geospatial data, Earth-system data, field measurement | 6 |
+| [lord-research-math](https://github.com/LORDOOLAA/lord-research-math) | Pure and applied mathematics: symbolic computation, Lean 4 formalisation, derivation and proof checking | 8 |
+| [lord-research-humanities](https://github.com/LORDOOLAA/lord-research-humanities) | History, philosophy, linguistics, literature, classics: source acquisition, close reading, annotation, citation | 7 |
+| [lord-research-public-health](https://github.com/LORDOOLAA/lord-research-public-health) | Epidemiology, health services, global health, nursing research and health policy: surveillance, population data, clustered analysis | 6 |
+| [lord-research-engineering](https://github.com/LORDOOLAA/lord-research-engineering) | Mechanical, electrical, civil, chemical and systems engineering: simulation governance, CAD, numerical credibility, HPC | 12 |
 
 The pipeline itself is developed in [lord-research-skills](https://github.com/LORDOOLAA/lord-research-skills), which is where the lifecycle skills and the review panel live and improve; the area repositories are built from it.
 
@@ -38,7 +44,7 @@ Every stage has a doer and a checker, and a number in the paper that cannot be t
 
 ## Where the skills come from
 
-The lifecycle skills are 107 vendored open-source skills from 34 repositories (MIT and Apache-2.0, byte-for-byte, each with `ORIGIN.md` and `LICENSE-UPSTREAM`) plus 21 written for this project and marked as ours. The field skills are vendored from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e688f379e7fbe287a9fae882b447d` (MIT). Every repository has its own `CREDITS.md`, `upstream.lock` and `skills.json`.
+The lifecycle skills are 107 vendored open-source skills from 34 repositories (MIT and Apache-2.0, byte-for-byte, each with `ORIGIN.md` and `LICENSE-UPSTREAM`) plus 21 written for this project and marked as ours. The field skills come from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e688f379e7fbe287a9fae882b447d` (MIT) plus, in each area, the best field-specific skill repositories that could be verified as MIT or Apache-2.0 at a pinned commit. Where a field has little usable open-source tooling, the repository says so in its README instead of padding the field layer. Every repository has its own `CREDITS.md`, `upstream.lock` and `skills.json`.
 
 The pipeline itself is MIT, Copyright 2026 Adel Abbas. The vendored skills keep their own licences.
 
