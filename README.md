@@ -14,6 +14,8 @@ One research project, start to finish, as agent skills: the question, the litera
 | [lord-research-medicine](https://github.com/LORDOOLAA/lord-research-medicine) | Clinician-researchers and health-data groups: cohort studies, prediction models, trial analyses, pathology and imaging pipelines | 21 |
 | [lord-research-physics](https://github.com/LORDOOLAA/lord-research-physics) | Physics, astronomy, quantum, materials and engineering simulation, including lab hardware design | 25 |
 
+The pipeline itself is developed in [lord-research-skills](https://github.com/LORDOOLAA/lord-research-skills), which is where the lifecycle skills and the review panel live and improve; the area repositories are built from it.
+
 Each area repository is complete on its own. You clone the one that matches your field and you have the whole pipeline plus that field's skills; nothing sends you to another repository for a skill.
 
 ## The shared pipeline
