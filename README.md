@@ -36,7 +36,7 @@ The checklists had been tested before that against two papers with a published r
 | [lord-research-public-health](https://github.com/LORDOOLAA/lord-research-public-health) | Epidemiology, health services, global health, nursing research, health policy: surveillance, population data, clustered analysis | 6 |
 | [lord-research-engineering](https://github.com/LORDOOLAA/lord-research-engineering) | Mechanical, electrical, civil, chemical and systems engineering: CAD, CAE, simulation governance, numerical credibility, HPC | 12 |
 
-The field layer is uneven, and says so. Biology carries 59 field skills and earth carries 6; each area README names what its field layer does not cover rather than padding it. What is the same in all eleven is the pipeline: 128 lifecycle skills, the checkers beside their stages, and the review panel.
+The field layer is uneven, and says so. Biology carries 59 field skills and earth carries 6; each area README names what its field layer does not cover rather than padding it. What is the same in all eleven is the pipeline: the lifecycle skills, the checkers beside their stages, and the review panel.
 
 ## The shared pipeline
 
@@ -56,7 +56,7 @@ A number in the paper that cannot be traced to `results/`, `runs/` or a table is
 
 ## Where the skills come from
 
-The lifecycle is 107 skills copied unchanged from 34 open-source repositories, MIT and Apache-2.0, plus 21 written for this project: 128 in all, the same in every repository here. Each vendored skill carries its `ORIGIN.md` and `LICENSE-UPSTREAM`, and `CREDITS.md` in each repository names the repository, path, commit and licence.
+The lifecycle is 107 skills copied unchanged from 34 open-source repositories, MIT and Apache-2.0, plus those written for this project. The exact count is in the core README, where it is generated from `skills.json`; the lifecycle layer is the same in every area repository here. Each vendored skill carries its `ORIGIN.md` and `LICENSE-UPSTREAM`, and `CREDITS.md` in each repository names the repository, path, commit and licence.
 
 The field skills come from `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e688f379e7fbe287a9fae882b447d` (MIT) plus, in each area, the field-specific repositories that could be verified as MIT or Apache-2.0 at a pinned commit: 214 field skills across the eleven.
 
