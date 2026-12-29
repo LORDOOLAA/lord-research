@@ -1,62 +1,105 @@
 {
-  "repository": "lord-research",
-  "core_commit": "d67fd6b866dce621627515ed32f5d143d8ca2208",
-  "generated": "2026-12-28",
-  "what": "The front door. Each area repository carries the full research lifecycle plus its field skills; this repository links to them and holds nothing else.",
-  "areas": [
-    {
-      "repository": "lord-research-ml",
-      "name": "Machine learning, AI and data science",
-      "who": "A project whose experiment is a model or a dataset",
-      "field_skills": 28,
-      "skills_json": "https://github.com/LORDOOLAA/lord-research-ml/blob/main/skills.json"
-    },
-    {
-      "repository": "lord-research-bio",
-      "name": "Biology, genomics and multi-omics",
-      "who": "Bench and computational biology, from sequences to neuroscience data",
-      "field_skills": 59,
-      "skills_json": "https://github.com/LORDOOLAA/lord-research-bio/blob/main/skills.json"
-    },
-    {
-      "repository": "lord-research-chemistry",
-      "name": "Chemistry, drug discovery and the wet lab",
-      "who": "Medicinal and computational chemistry, analytical labs, lab automation",
-      "field_skills": 21,
-      "skills_json": "https://github.com/LORDOOLAA/lord-research-chemistry/blob/main/skills.json"
-    },
-    {
-      "repository": "lord-research-medicine",
-      "name": "Medicine, clinical research and medical imaging",
-      "who": "Clinician-researchers, health-data scientists, imaging and pathology groups",
-      "field_skills": 21,
-      "skills_json": "https://github.com/LORDOOLAA/lord-research-medicine/blob/main/skills.json"
-    },
-    {
-      "repository": "lord-research-physics",
-      "name": "Physics, astronomy, materials and engineering simulation",
-      "who": "Physicists, astronomers, materials scientists and engineers",
-      "field_skills": 25,
-      "skills_json": "https://github.com/LORDOOLAA/lord-research-physics/blob/main/skills.json"
-    }
-  ],
-  "shared_pipeline": {
-    "lifecycle_skills": 128,
-    "vendored": 107,
-    "written_here": 21,
-    "core_commit": "d67fd6b"
+ "repository": "lord-research",
+ "core_commit": "5d2103f352596a5cafe91886802c20c6b7b75a2b",
+ "generated": "2026-12-29",
+ "what": "The front door. Each area repository carries the full research lifecycle plus its field skills; this repository links to them and holds nothing else.",
+ "areas": [
+  {
+   "repository": "lord-research-ml",
+   "name": "Machine learning, AI and data science",
+   "who": "A project whose experiment is a model or a dataset",
+   "field_skills": 28,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-ml/blob/main/skills.json"
   },
-  "stage_order": [
-    "envelope",
-    "question",
-    "prior-art",
-    "citation",
-    "design",
-    "run",
-    "analysis",
-    "write",
-    "review",
-    "ship"
-  ],
-  "skills": []
+  {
+   "repository": "lord-research-bio",
+   "name": "Biology, genomics and multi-omics",
+   "who": "Bench and computational biology, from sequences to neuroscience data",
+   "field_skills": 59,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-bio/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-chemistry",
+   "name": "Chemistry, drug discovery and the wet lab",
+   "who": "Medicinal and computational chemistry, analytical labs, lab automation",
+   "field_skills": 21,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-chemistry/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-medicine",
+   "name": "Medicine, clinical research and medical imaging",
+   "who": "Clinician-researchers, health-data scientists, imaging and pathology groups",
+   "field_skills": 21,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-medicine/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-physics",
+   "name": "Physics, astronomy, materials and instrumentation",
+   "who": "Physicists, astronomers, materials scientists, instrument builders",
+   "field_skills": 25,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-physics/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-social-science",
+   "name": "Social science: economics, psychology, sociology, political science, education",
+   "who": "Causal design, RCTs, surveys, qualitative coding, replication packages",
+   "field_skills": 20,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-social-science/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-earth",
+   "name": "Earth, climate and environmental science",
+   "who": "Geoscience, climate, ocean and atmospheric data, field measurement",
+   "field_skills": 6,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-earth/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-math",
+   "name": "Mathematics and theory",
+   "who": "Symbolic computation, Lean 4 formalisation, derivations, proof checking",
+   "field_skills": 9,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-math/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-humanities",
+   "name": "Humanities: history, philosophy, linguistics, literature, classics",
+   "who": "Source acquisition, close reading, annotation, citation",
+   "field_skills": 7,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-humanities/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-public-health",
+   "name": "Public health, epidemiology and health services",
+   "who": "Surveillance, population data, clustered analysis, health policy",
+   "field_skills": 6,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-public-health/blob/main/skills.json"
+  },
+  {
+   "repository": "lord-research-engineering",
+   "name": "Engineering and simulation",
+   "who": "CAD, CAE, simulation governance, numerical credibility, HPC",
+   "field_skills": 12,
+   "skills_json": "https://github.com/LORDOOLAA/lord-research-engineering/blob/main/skills.json"
+  }
+ ],
+ "shared_pipeline": {
+  "lifecycle_skills": 128,
+  "vendored": 107,
+  "written_here": 21,
+  "source_repositories": 34,
+  "core_commit": "5d2103f"
+ },
+ "stage_order": [
+  "envelope",
+  "question",
+  "prior-art",
+  "design",
+  "run",
+  "analysis",
+  "write",
+  "review",
+  "ship"
+ ],
+ "field_skills_total": 214,
+ "skills": []
 }
