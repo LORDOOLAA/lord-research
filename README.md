@@ -16,7 +16,7 @@ You clone one area and you have the whole pipeline plus that field's skills. Not
 
 Two real papers went through the review panel in December 2026, and both came out corrected in public.
 
-On the threshold paper the multiplicity check took out a claim the paper had made at every step of its measurement, and the number check found the pre-registration's coverage count wrong ([17a198f2](https://github.com/LORDOOLAA/threshold-invariance/commit/17a198f2e2c023e189c91786543bc199ebe70627)). On the grokking paper the panel found six numbers in the text that disagreed with the code, and a robustness claim in the abstract that the ledger does not support ([b44c6cf](https://github.com/LORDOOLAA/grokking-composite/commit/b44c6cf33578de9b4c1fc56cb87c86df88b7a8ed)).
+On the threshold paper the multiplicity check took out a claim the paper had made at every step of its measurement, and the number check found the pre-registration's coverage count wrong ([17a198f2](https://github.com/LORDOOLAA/lord-threshold-invariance/commit/17a198f2e2c023e189c91786543bc199ebe70627)). On the grokking paper the panel found six numbers in the text that disagreed with the code, and a robustness claim in the abstract that the ledger does not support ([b44c6cf](https://github.com/LORDOOLAA/lord-grokking-composite/commit/b44c6cf33578de9b4c1fc56cb87c86df88b7a8ed)).
 
 The checklists had been tested before that against two papers with a published record of what was wrong with them: Bem (2011), and a vitamin D paper retracted in 2024. They found nine of the thirteen documented problems, partly found three, and missed one, the competing-interests declaration, which the section reviewer now reads. The core repository's README has the detail and the two commits.
 
@@ -31,7 +31,7 @@ The checklists had been tested before that against two papers with a published r
 | [lord-research-physics](https://github.com/LORDOOLAA/lord-research-physics) | Physics, astronomy, quantum and materials: measuring and modelling a physical system, including the instrument | 25 |
 | [lord-research-social-science](https://github.com/LORDOOLAA/lord-research-social-science) | Economics, psychology, sociology, political science, education, management: causal design, RCTs, surveys, qualitative coding, replication packages | 20 |
 | [lord-research-earth](https://github.com/LORDOOLAA/lord-research-earth) | Geoscience, climate, environmental, ocean and atmospheric science: geospatial and Earth-system data, field measurement | 6 |
-| [lord-research-math](https://github.com/LORDOOLAA/lord-research-math) | Pure and applied mathematics: symbolic computation, Lean 4 formalisation, derivations, proof checking | 9 |
+| [lord-research-math](https://github.com/LORDOOLAA/lord-research-math) | Pure and applied mathematics: symbolic computation, Lean 4 formalisation, derivations, proof checking | 10 |
 | [lord-research-humanities](https://github.com/LORDOOLAA/lord-research-humanities) | History, philosophy, linguistics, literature, classics: source acquisition, close reading, annotation, citation | 7 |
 | [lord-research-public-health](https://github.com/LORDOOLAA/lord-research-public-health) | Epidemiology, health services, global health, nursing research, health policy: surveillance, population data, clustered analysis | 6 |
 | [lord-research-engineering](https://github.com/LORDOOLAA/lord-research-engineering) | Mechanical, electrical, civil, chemical and systems engineering: CAD, CAE, simulation governance, numerical credibility, HPC | 12 |
@@ -42,7 +42,7 @@ The field layer is uneven, and says so. Biology carries 59 field skills and eart
 
 | Stage | What happens | Checkers beside it |
 |---|---|---|
-| Envelope | `capability-profile` runs the entry interview: field, question or area, deadline, purpose, team, data, deliverable, definition of done. `--route` sends a written question straight to the prior-art check and an area through ideation, and turns the weeks left into a depth tier that caps how many experiments, baselines and ablations a plan may contain | `profile.py --check` blocks on anything unanswered |
+| Envelope | `capability-profile` runs the entry interview: field, question or area, deadline, purpose, team, data, deliverable, citation style, definition of done. `--route` sends a written question straight to the prior-art check and an area through ideation, and turns the weeks left into a depth tier that caps how many experiments, baselines and ablations a plan may contain | `profile.py --check` blocks on anything unanswered |
 | Question | `interview-me`, `scientific-brainstorming`, `hypothesis-generation`, `idea-posterior` | `research-question-audit` |
 | Prior art | `check-originality`, `novelty-duplication-advisory`, `literature-review`, `systematic-review`, `research-gap-finder` | `citation-audit`, `citation-forensics` |
 | Design | `metric-choice`, `experimental-design`, `design-of-experiments`, `power-analysis`, `preregister` | `data-leakage-audit` before any code |
